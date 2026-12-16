@@ -1,0 +1,14 @@
+
+#!/bin/bash
+
+# Rede do laboratorio
+rede="192.168.56.0/24"
+
+# Descobrir dispositivos ativos
+nmap -sn $rede
+
+# Endereco do alvo escolhido
+alvo="192.168.56.10"
+
+# Identificar servicos
+nmap -sV -p 21,80,445 $alvo
